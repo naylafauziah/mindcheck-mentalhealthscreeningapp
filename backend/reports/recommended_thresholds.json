@@ -1,0 +1,22 @@
+{
+  "Gejala Somatik": {
+    "threshold": 0.1,
+    "best_f1": 1.0
+  },
+  "Gejala Cemas": {
+    "threshold": 0.6,
+    "best_f1": 1.0
+  },
+  "Gejala Depresi": {
+    "threshold": 0.39999999999999997,
+    "best_f1": 0.9743589743589743
+  },
+  "Gejala Kognitif": {
+    "threshold": 0.35,
+    "best_f1": 0.9908256880733944
+  },
+  "Gejala Penurunan Energi": {
+    "threshold": 0.49999999999999994,
+    "best_f1": 1.0
+  }
+}

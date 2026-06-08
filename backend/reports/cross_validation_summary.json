@@ -1,0 +1,178 @@
+{
+  "n_splits": 5,
+  "epochs": 25,
+  "batch_size": 16,
+  "mean_val_loss_best": 0.0656462088227272,
+  "std_val_loss_best": 0.014177058914243444,
+  "mean_val_binary_accuracy_best": 0.993112051486969,
+  "std_val_binary_accuracy_best": 0.0027882149069806805,
+  "mean_val_exact_match_accuracy": 0.9669989722507708,
+  "std_val_exact_match_accuracy": 0.016135021360502818,
+  "folds": [
+    {
+      "fold": 1,
+      "val_loss_best": 0.05590742826461792,
+      "val_binary_accuracy_best": 0.9957142472267151,
+      "val_exact_match_accuracy": 0.9785714285714285,
+      "per_label": {
+        "Gejala Somatik": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Cemas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Depresi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Kognitif": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Penurunan Energi": {
+          "precision": 0.9829059829059829,
+          "recall": 0.9913793103448276,
+          "f1": 0.9871244635193134
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "val_loss_best": 0.04487479478120804,
+      "val_binary_accuracy_best": 0.9914286136627197,
+      "val_exact_match_accuracy": 0.9571428571428572,
+      "per_label": {
+        "Gejala Somatik": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Cemas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Depresi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Kognitif": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Penurunan Energi": {
+          "precision": 0.975609756097561,
+          "recall": 0.975609756097561,
+          "f1": 0.975609756097561
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "val_loss_best": 0.0862177237868309,
+      "val_binary_accuracy_best": 0.9913669228553772,
+      "val_exact_match_accuracy": 0.9568345323741008,
+      "per_label": {
+        "Gejala Somatik": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1": 0.9876543209876543
+        },
+        "Gejala Cemas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Depresi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Kognitif": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Penurunan Energi": {
+          "precision": 0.9739130434782609,
+          "recall": 0.9911504424778761,
+          "f1": 0.9824561403508772
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "val_loss_best": 0.07235819101333618,
+      "val_binary_accuracy_best": 0.9971223473548889,
+      "val_exact_match_accuracy": 0.9928057553956835,
+      "per_label": {
+        "Gejala Somatik": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Cemas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Depresi": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Kognitif": {
+          "precision": 0.9901960784313726,
+          "recall": 1.0,
+          "f1": 0.9950738916256158
+        },
+        "Gejala Penurunan Energi": {
+          "precision": 0.9919354838709677,
+          "recall": 1.0,
+          "f1": 0.9959514170040485
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "val_loss_best": 0.06887290626764297,
+      "val_binary_accuracy_best": 0.989928126335144,
+      "val_exact_match_accuracy": 0.9496402877697842,
+      "per_label": {
+        "Gejala Somatik": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Cemas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Depresi": {
+          "precision": 0.9809523809523809,
+          "recall": 1.0,
+          "f1": 0.9903846153846153
+        },
+        "Gejala Kognitif": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "Gejala Penurunan Energi": {
+          "precision": 0.9603174603174603,
+          "recall": 1.0,
+          "f1": 0.9797570850202428
+        }
+      }
+    }
+  ]
+}

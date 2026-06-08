@@ -1,0 +1,129 @@
+{
+  "model_path": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\ml_model\\model.h5",
+  "dataset_path": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\data\\data_ann_5symptom.csv",
+  "loss_function": "<LossFunctionWrapper(<function binary_crossentropy at 0x000001B460A00F40>, kwargs={'from_logits': False, 'label_smoothing': 0.0, 'axis': -1})>",
+  "ground_truth": "srq20_subscale_balanced_rule",
+  "csv_vs_rule_label_agreement": {
+    "exact_match": 0.22955523672883787,
+    "per_label_accuracy": {
+      "Gejala Somatik": 0.7087517934002869,
+      "Gejala Cemas": 0.7058823529411765,
+      "Gejala Depresi": 0.6197991391678622,
+      "Gejala Kognitif": 0.6958393113342898,
+      "Gejala Penurunan Energi": 0.5982783357245337
+    },
+    "exact_match_by_total_score": {
+      "0": 1.0,
+      "1": 0.0,
+      "2": 0.09259259259259259,
+      "3": 0.06451612903225806,
+      "4": 0.03614457831325301,
+      "5": 0.14285714285714285,
+      "6": 0.02040816326530612,
+      "7": 0.07017543859649122,
+      "8": 0.05405405405405406,
+      "9": 0.07894736842105263,
+      "10": 0.11764705882352941,
+      "11": 0.24242424242424243,
+      "12": 0.48,
+      "13": 0.45,
+      "14": 0.6,
+      "15": 0.65,
+      "16": 0.6923076923076923,
+      "17": 1.0,
+      "18": 1.0,
+      "19": 1.0,
+      "20": 1.0
+    }
+  },
+  "test_loss": 0.04534601792693138,
+  "test_binary_accuracy": 0.9942857027053833,
+  "test_keras_accuracy_metric": null,
+  "test_exact_match_accuracy": 0.9714285714285714,
+  "keras_metrics_names": [
+    "loss",
+    "compile_metrics"
+  ],
+  "classification_report": {
+    "Gejala Somatik": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 51.0
+    },
+    "Gejala Cemas": {
+      "precision": 0.9818181818181818,
+      "recall": 1.0,
+      "f1-score": 0.9908256880733944,
+      "support": 54.0
+    },
+    "Gejala Depresi": {
+      "precision": 0.95,
+      "recall": 1.0,
+      "f1-score": 0.9743589743589743,
+      "support": 38.0
+    },
+    "Gejala Kognitif": {
+      "precision": 0.9818181818181818,
+      "recall": 1.0,
+      "f1-score": 0.9908256880733944,
+      "support": 54.0
+    },
+    "Gejala Penurunan Energi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "micro avg": {
+      "precision": 0.9846743295019157,
+      "recall": 1.0,
+      "f1-score": 0.9922779922779923,
+      "support": 257.0
+    },
+    "macro avg": {
+      "precision": 0.9827272727272728,
+      "recall": 1.0,
+      "f1-score": 0.9912020701011526,
+      "support": 257.0
+    },
+    "weighted avg": {
+      "precision": 0.984966395472232,
+      "recall": 1.0,
+      "f1-score": 0.9923533670722475,
+      "support": 257.0
+    },
+    "samples avg": {
+      "precision": 0.6864285714285714,
+      "recall": 0.6928571428571428,
+      "f1-score": 0.6892290249433106,
+      "support": 257.0
+    }
+  },
+  "plots": {
+    "confusion_matrices": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\reports\\confusion_matrices.png",
+    "precision_recall_f1_bars": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\reports\\prf_bars.png",
+    "manual_new_cases_probs": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\reports\\manual_new_cases_probs.png"
+  },
+  "manual_new_cases_json": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\reports\\manual_new_cases.json",
+  "recommended_thresholds_json": "C:\\KULIAH\\NGULI\\TERM 8\\MODEL\\model oke - Copy (2)\\backend\\reports\\recommended_thresholds.json",
+  "recommended_thresholds_env": {
+    "somatik": 0.1,
+    "cemas": 0.6,
+    "depresi": 0.39999999999999997,
+    "kognitif": 0.35,
+    "penurunan_energi": 0.49999999999999994
+  },
+  "notes": {
+    "threshold": 0.5,
+    "split": "train_test_split(test_size=0.2, random_state=42)",
+    "labels_order_in_training": [
+      "Gejala Somatik",
+      "Gejala Cemas",
+      "Gejala Depresi",
+      "Gejala Kognitif",
+      "Gejala Penurunan Energi"
+    ],
+    "exact_match_accuracy_definition": "mean(all_5_labels_match_per_sample)"
+  }
+}

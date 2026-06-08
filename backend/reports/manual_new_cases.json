@@ -1,0 +1,164 @@
+[
+  {
+    "name": "kasus_umum",
+    "input_20": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "labels_order": [
+      "Gejala Somatik",
+      "Gejala Cemas",
+      "Gejala Depresi",
+      "Gejala Kognitif",
+      "Gejala Penurunan Energi"
+    ],
+    "expected_5": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "pred_prob_5": [
+      0.9999943971633911,
+      0.9804292321205139,
+      0.7022227048873901,
+      0.006459093652665615,
+      0.08622114360332489
+    ],
+    "pred_5": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "matches_expected_exact": true
+  },
+  {
+    "name": "healthy",
+    "input_20": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels_order": [
+      "Gejala Somatik",
+      "Gejala Cemas",
+      "Gejala Depresi",
+      "Gejala Kognitif",
+      "Gejala Penurunan Energi"
+    ],
+    "expected_5": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pred_prob_5": [
+      2.9956558137200773e-05,
+      2.581486478447914e-05,
+      0.00019460688054095954,
+      4.261492904333863e-06,
+      5.18091328558512e-05
+    ],
+    "pred_5": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "matches_expected_exact": true
+  },
+  {
+    "name": "severe",
+    "input_20": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "labels_order": [
+      "Gejala Somatik",
+      "Gejala Cemas",
+      "Gejala Depresi",
+      "Gejala Kognitif",
+      "Gejala Penurunan Energi"
+    ],
+    "expected_5": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "pred_prob_5": [
+      0.9999999403953552,
+      0.999965488910675,
+      0.9999998807907104,
+      0.9999276995658875,
+      0.9999986886978149
+    ],
+    "pred_5": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "matches_expected_exact": true
+  }
+]
